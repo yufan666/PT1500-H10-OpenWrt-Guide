@@ -1,0 +1,3 @@
+acc69d23eb4e642582850559aed933d2d2cfceef5d5d23fac8447096971cc9d6  ./youhua-pt1570-r10-cu-4ge.boot.bin
+8b9ac1638b4885a0e0d538ae10fa07dc23a5992fe29e61e960f678d4df998d5f  ./youhua-pt1570-r10-cu-4ge.fip.bin
+f06603327899eade33e47a6f22980d5e4697248677ab116b64e28a1aea5de17e  ./youhua-pt1570-r10-cu-4ge.manifest.json
